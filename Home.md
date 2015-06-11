@@ -1,5 +1,5 @@
 # Criminalyzer 
-___### Career Paths Recommendation Engine , the Breaking Bad Edition___
+___Career Paths Recommendation Engine , the Breaking Bad Edition___
  
 Today's modern criminal enterprises do not have the time or resources to nurture the talents their members present.  Much like the upskilling our own team faces, crime lords (the LTs of the criminal world)  must have a way to review the talents of their recruits.  Taking it a step further, Crimanlyzer, helps those CLs make recommendations to prospective candidates as to the best focus for their future career.
  
